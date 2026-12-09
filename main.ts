@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const REVIEW =
-  "The vet smelled like other dogs, poked my butt, then bribed me with a biscuit. Four stars \u2014 lost one for the thermometer, kept the rest for the treats.";
+  "The vet smelled like other dogs, poked my butt, then paid me off in biscuits. Four stars — one docked for the thermometer, three for the bribe.";
 
 const MAX_LEN = 200;
 const OUT_DIR = "/output";
