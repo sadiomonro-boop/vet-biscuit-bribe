@@ -1,0 +1,1 @@
+{"description":"One dog's one-line Yelp review of the vet, for make.fun","license":"MIT","name":"vet-biscuit-bribe","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"0.1.0"}
